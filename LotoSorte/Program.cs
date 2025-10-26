@@ -1,0 +1,3 @@
+﻿using LotoSorte;
+
+InterfaceUsuario.Executar();
